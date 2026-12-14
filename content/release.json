@@ -1,19 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "repository": "world-law-us-02",
-  "sourceXMLSha256": "9597fbec3ad28092b7ed17ff237857589db1dd1e2bc2f38ace99403d44ce09eb",
-  "sourceReviewSha256": "9626e20ef71c87a82ec3fca3143f5e6619a72871d934fdfa33ef5fc2a3701910",
-  "catalogPath": "catalog-shards/us-title2-pl119-154-20261214.json",
-  "catalogSha256": "0d2dcf3ad9aaefc59e51fd5d4d0d007a24351e31974ad2f47c348961a4caf3b6",
-  "catalogBytes": 9916819,
-  "rendererSha256": "7fd777984332bd45cacdd4451ab65b45327430c9d7de06ac6facbe8bb702bfcb",
-  "pinsSha256": "8214524e52c47f0b15694a29749b3b2739ea715d5a4ebed1cc16f002a4b9359d",
-  "sourceTemplates": {
-    "templates/page-prefix.tpl": "72c4c5735bebadd83248df9f5c2f8908386e536c90e77f66b0d5cedaa6e0bdc7",
-    "templates/page-suffix.tpl": "ddd770fbbc06f53b03ceeb12d82457cb706a0c42bf155fd34036b82104e6ae92",
-    "style.css": "c22e1e0253c57631f7924f0aae44ab48e616627b280a2f6db80f84146c796e9e",
-    "us-structured.css": "cb7d1453df256e82833eb327c86509f6d2cccab0780af0a683b29b3f059a4fc8"
-  },
+  "asOf": "2026-12-14T10:58:35.705342+00:00",
   "sourcePackages": [
     {
       "codeTitle": 2,
@@ -31,7 +19,48 @@
       "noteContainedSectionsNotCounted": 26,
       "emptyStatusOnlySourceBlocksNotCounted": 584,
       "renderer": "uslm-section-text-v10-title2"
+    },
+    {
+      "codeTitle": 12,
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "positiveLawTitleMetadataObserved": false,
+      "catalogPath": "catalog-shards/us-title12-pl119-154-20261214.json",
+      "catalogSha256": "af31bfc626119f07be979251a44f1fd0ac36425ba95acca1d981209cb82e5e1a",
+      "documents": 1685,
+      "distinctCodeIdentifiers": 1685,
+      "distinctRetainedBodyHashes": 1674,
+      "sourceXMLSha256": "486b910383114c90ab0561c9f80ca9879b0dffa3d047a3ea00dfdf1698ce7f1e",
+      "sourceReviewSha256": "da8ed750e77f674781c5e7e71fb7fabbb2cb71f34bd95ec580dc29d1ba04c4aa",
+      "retainedStatutoryNonWhitespaceCharacters": 5809788,
+      "retainedLeaves": 146627,
+      "omittedSubtrees": 3711,
+      "noteContainedSectionsNotCounted": 81,
+      "emptyStatusOnlySourceBlocksNotCounted": 314,
+      "normativeTableOmissionSubtrees": 4,
+      "sourceExcerptDocuments": 3,
+      "renderer": "uslm-section-text-v11-title12",
+      "rendererSha256": "d76e85c53b3a2f2789bdc25a7b1777893198f3ed0202e4266d1a44311a83cb3b",
+      "pinsSha256": "0477810b29409bcb377692c05b138b1b12940b100c69349af86d451274dcac0f"
     }
   ],
-  "asOf": "2026-12-14T10:13:04.719002+00:00"
+  "previousCommit": "f05a277f078a86dd5fe2c2cc568ff67f8fec3889",
+  "previousFullManifestPath": "content/pre-title12-full-manifest.json",
+  "previousFullManifestSha256": "90499937afca32c13bfa94116231af6b6e11e15cd1717c59d763ed2146ced2f6",
+  "previousMutableSnapshotPath": "content/pre-title12-mutable-snapshot.json",
+  "previousMutableSnapshotSha256": "bb5a4ecf7ff44234da76c9e1b8d285b0f6efeedbeb37cb7de794765607a2dedd",
+  "protectedManifestPath": "content/pre-title12-preserved-files.json",
+  "protectedManifestSha256": "4aeecf8d072537265e1b455c1f48fb979708b277e7019930127a3b7869be57d1",
+  "previousValidatorSha256": "5e8bff576d3592f1accfb634d79f7771f6eeeb9208faa39aa759c2e2b394b0c5",
+  "previousBuilderSha256": "95410f89f6690790fbd753ac1038a76c91361490f1218148fccaefc7d0ab942c",
+  "newCatalogPath": "catalog-shards/us-title12-pl119-154-20261214.json",
+  "newCatalogSha256": "af31bfc626119f07be979251a44f1fd0ac36425ba95acca1d981209cb82e5e1a",
+  "newRendererSha256": "d76e85c53b3a2f2789bdc25a7b1777893198f3ed0202e4266d1a44311a83cb3b",
+  "newPinsSha256": "0477810b29409bcb377692c05b138b1b12940b100c69349af86d451274dcac0f",
+  "newSourceReviewSha256": "da8ed750e77f674781c5e7e71fb7fabbb2cb71f34bd95ec580dc29d1ba04c4aa",
+  "oldSourceTemplateHashes": {
+    "templates/page-prefix.tpl": "72c4c5735bebadd83248df9f5c2f8908386e536c90e77f66b0d5cedaa6e0bdc7",
+    "templates/page-suffix.tpl": "ddd770fbbc06f53b03ceeb12d82457cb706a0c42bf155fd34036b82104e6ae92",
+    "style.css": "c22e1e0253c57631f7924f0aae44ab48e616627b280a2f6db80f84146c796e9e",
+    "us-structured.css": "cb7d1453df256e82833eb327c86509f6d2cccab0780af0a683b29b3f059a4fc8"
+  }
 }
