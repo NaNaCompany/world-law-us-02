@@ -3,18 +3,18 @@
   "repository": "world-law-us-02",
   "publicBase": "https://nanalab.kr/world-law-us-02/",
   "counts": {
-    "distinctCodeSections": 2778,
-    "sourceSnapshotRecords": 2778,
-    "sourceTitlePackages": 3,
-    "localNormativeBodyDocuments": 2773,
+    "distinctCodeSections": 3224,
+    "sourceSnapshotRecords": 3224,
+    "sourceTitlePackages": 4,
+    "localNormativeBodyDocuments": 3219,
     "sourceExcerptDocuments": 5,
-    "localLawDocuments": 2778,
-    "localHtmlPages": 2782,
-    "sitemapUrls": 2782,
-    "noteContainedSectionsNotCounted": 107,
-    "emptyStatusOnlySourceBlocksNotCounted": 903
+    "localLawDocuments": 3224,
+    "localHtmlPages": 3228,
+    "sitemapUrls": 3228,
+    "noteContainedSectionsNotCounted": 110,
+    "emptyStatusOnlySourceBlocksNotCounted": 906
   },
-  "asOf": "2026-12-14T11:47:45.162445+00:00",
+  "asOf": "2026-12-14T12:22:09.861067+00:00",
   "languages": [
     "ko",
     "en",
