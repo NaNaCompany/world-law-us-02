@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "repository": "world-law-us-02",
+  "sourceXMLSha256": "9597fbec3ad28092b7ed17ff237857589db1dd1e2bc2f38ace99403d44ce09eb",
+  "sourceReviewSha256": "9626e20ef71c87a82ec3fca3143f5e6619a72871d934fdfa33ef5fc2a3701910",
+  "catalogPath": "catalog-shards/us-title2-pl119-154-20261214.json",
+  "catalogSha256": "0d2dcf3ad9aaefc59e51fd5d4d0d007a24351e31974ad2f47c348961a4caf3b6",
+  "catalogBytes": 9916819,
+  "rendererSha256": "7fd777984332bd45cacdd4451ab65b45327430c9d7de06ac6facbe8bb702bfcb",
+  "pinsSha256": "8214524e52c47f0b15694a29749b3b2739ea715d5a4ebed1cc16f002a4b9359d",
+  "sourceTemplates": {
+    "templates/page-prefix.tpl": "72c4c5735bebadd83248df9f5c2f8908386e536c90e77f66b0d5cedaa6e0bdc7",
+    "templates/page-suffix.tpl": "ddd770fbbc06f53b03ceeb12d82457cb706a0c42bf155fd34036b82104e6ae92",
+    "style.css": "c22e1e0253c57631f7924f0aae44ab48e616627b280a2f6db80f84146c796e9e",
+    "us-structured.css": "cb7d1453df256e82833eb327c86509f6d2cccab0780af0a683b29b3f059a4fc8"
+  },
+  "sourcePackages": [
+    {
+      "codeTitle": 2,
+      "documents": 1028,
+      "distinctCodeIdentifiers": 1028,
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "positiveLawTitleMetadataObserved": false,
+      "catalogPath": "catalog-shards/us-title2-pl119-154-20261214.json",
+      "sourceXMLSha256": "9597fbec3ad28092b7ed17ff237857589db1dd1e2bc2f38ace99403d44ce09eb",
+      "retainedStatutoryNonWhitespaceCharacters": 1463270,
+      "retainedLeaves": 40668,
+      "omittedSubtrees": 2059,
+      "normativeTableOmissionSubtrees": 2,
+      "sourceExcerptDocuments": 2,
+      "noteContainedSectionsNotCounted": 26,
+      "emptyStatusOnlySourceBlocksNotCounted": 584,
+      "renderer": "uslm-section-text-v10-title2"
+    }
+  ],
+  "asOf": "2026-12-14T10:13:04.719002+00:00"
+}
