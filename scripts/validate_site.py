@@ -1,4 +1,4 @@
-"""Dispatch the additive combined build/validation,retaining all previous guards."""
+"""Dispatch additive build/validation while retaining all earlier guards."""
 from pathlib import Path
 import runpy
-runpy.run_path(str(Path(__file__).with_name('validate_combined_v4.py')),run_name="__main__")
+runpy.run_path(str(Path(__file__).with_name('validate_combined_v5.py')),run_name="__main__")
